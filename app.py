@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Hello 고언미 👋")
+st.title("Hello 고은미 👋")
 st.markdown(
     """ 
     This is a playground for you to try Streamlit and have fun. 
